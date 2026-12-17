@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-GRewriter accepted by VLDB 2025.
+GRewriter was accepted by VLDB 2025.

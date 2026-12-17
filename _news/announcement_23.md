@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Give a talk at ETH Zurich (Hosted by [Prof. Zhendong Su](https://people.inf.ethz.ch/suz/)).
+Gave a talk at ETH Zurich (Hosted by [Prof. Zhendong Su](https://people.inf.ethz.ch/suz/)).

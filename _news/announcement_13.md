@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-SQLDriller accepted by SIGMOD 2025.
+SQLDriller was accepted by SIGMOD 2025.

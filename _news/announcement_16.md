@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Give a talk at Peking University (Hosted by [Prof. Meng Sun](https://math.pku.edu.cn/teachers/sunm/indexen.html)).
+Gave a talk at Peking University (Hosted by [Prof. Meng Sun](https://math.pku.edu.cn/teachers/sunm/indexen.html)).
