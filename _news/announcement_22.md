@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[SQLSolver](https://github.com/SJTU-IPADS/SQLSolver) is used by [Datadog](https://www.datadoghq.com/) in [sqleq](https://github.com/datadog-labs/sqleq).
+[SQLSolver](https://github.com/SJTU-IPADS/SQLSolver) is used by [Datadog](https://github.com/datadog-labs/sqleq).
